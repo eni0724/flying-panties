@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 23aeef423da3ac7488b4807dfbfbd8d0
+guid: 659e8ae85bdd20d4fa2660bee1292ecb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2687818130889471459
-    second: "R1Pan - \uBCF5\uC0AC\uBCF8 (2) - \uBCF5\uC0AC\uBCF8 - \uBCF5\uC0AC\uBCF8_0"
+      213: -1013637398579565689
+    second: "ending f - \uBCF5\uC0AC\uBCF8_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "R1Pan - \uBCF5\uC0AC\uBCF8 (2) - \uBCF5\uC0AC\uBCF8 - \uBCF5\uC0AC\uBCF8_0"
+      name: "ending f - \uBCF5\uC0AC\uBCF8_0"
       rect:
         serializedVersion: 2
-        x: 3
-        y: 3
-        width: 19
-        height: 22
+        x: 0
+        y: 0
+        width: 69
+        height: 41
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d1a8a7f86a3f2bad0800000000000000
-      internalID: -2687818130889471459
+      spriteID: 78b2d9e0826dee1f0800000000000000
+      internalID: -1013637398579565689
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "R1Pan - \uBCF5\uC0AC\uBCF8 (2) - \uBCF5\uC0AC\uBCF8 - \uBCF5\uC0AC\uBCF8_0": -2687818130889471459
+      "ending f - \uBCF5\uC0AC\uBCF8_0": -1013637398579565689
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

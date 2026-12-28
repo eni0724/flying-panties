@@ -1,19 +1,19 @@
 fileFormatVersion: 2
-guid: efa33ec5ef2534144b0cccbed146a2b3
+guid: 206dbe4eadd0edb46b0008bd25d16f1d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7146392021801426229
-    second: R1Pan_0
+      213: -4583612909155292126
+    second: R2Pan Jump_0
   - first:
-      213: -6396545115268190318
-    second: R1Pan_1
+      213: -8922817420919748696
+    second: R2Pan Jump_1
   - first:
-      213: -5912334799200334428
-    second: R1Pan_2
+      213: -4676888761289299600
+    second: R2Pan Jump_2
   - first:
-      213: 4852750533831428871
-    second: R1Pan_3
+      213: 1447410901172220155
+    second: R2Pan Jump_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,13 +109,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: R1Pan_0
+      name: R2Pan Jump_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 20
-        height: 27
+        x: 4
+        y: 1
+        width: 22
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bc227d2c15ae2dc90800000000000000
-      internalID: -7146392021801426229
+      spriteID: 22c67e9185cb360c0800000000000000
+      internalID: -4583612909155292126
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: R1Pan_1
+      name: R2Pan Jump_1
       rect:
         serializedVersion: 2
-        x: 20
-        y: 0
-        width: 20
-        height: 27
+        x: 27
+        y: 1
+        width: 19
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -146,20 +146,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 29feda6ab18ea37a0800000000000000
-      internalID: -6396545115268190318
+      spriteID: 8a7496ea4d8cb2480800000000000000
+      internalID: -8922817420919748696
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: R1Pan_2
+      name: R2Pan Jump_2
       rect:
         serializedVersion: 2
-        x: 40
-        y: 0
-        width: 20
-        height: 27
+        x: 50
+        y: 1
+        width: 18
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -168,8 +168,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4adcb7433da23fda0800000000000000
-      internalID: -5912334799200334428
+      spriteID: 079a559637a581fb0800000000000000
+      internalID: -4676888761289299600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: R2Pan Jump_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0f560cb8c361410800000000000000
+      internalID: 1447410901172220155
       vertices: []
       indices: 
       edges: []
@@ -178,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: fb1f164af76491d4d97601c83e2736bf
+    spriteID: 0e2741437b894384ead4e38070baca78
     internalID: 0
     vertices: []
     indices: 
@@ -186,13 +208,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":20.0,"y":27.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      R1Pan_0: -7146392021801426229
-      R1Pan_1: -6396545115268190318
-      R1Pan_2: -5912334799200334428
+      R2Pan Jump_0: -4583612909155292126
+      R2Pan Jump_1: -8922817420919748696
+      R2Pan Jump_2: -4676888761289299600
+      R2Pan Jump_3: 1447410901172220155
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
